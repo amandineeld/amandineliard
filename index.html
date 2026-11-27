@@ -1,0 +1,231 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Amandine Liard — Journaliste, rédactrice et créatrice de contenus</title>
+<meta name="description" content="Amandine Liard, journaliste et créatrice de contenus. Reportages (société, tourisme, santé mentale, culture, handicap), contenus de marque, stratégie et création pour les réseaux sociaux, scripts de podcasts et de vidéos, sourcing d'invités, discours, ateliers d'écriture. Parlons de votre projet.">
+<meta property="og:title" content="Amandine Liard — Journaliste & créatrice de contenus">
+<meta property="og:description" content="Journaliste et créatrice de contenus : reportages, contenus de marque, réseaux sociaux, podcasts, discours, ateliers d'écriture.">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="fr_FR">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Big+Shoulders+Display:wght@600;800&family=Source+Serif+4:ital,opsz,wght@0,8..60,400;0,8..60,600;1,8..60,400&family=JetBrains+Mono:wght@400;600&display=swap">
+<style>
+:root{
+  --paper:#F4EEEF;--card:#FFFFFF;--ink:#1C1418;--muted:#62575C;--rule:#D9CDD1;
+  --c:#6E1630;--deep:#5A1127;--soft:#F6E3E8;--light:#E8B04A;--on-deep:#FFFFFF;--on-deep-muted:#EBC9D3;
+  --display:"Big Shoulders Display","Arial Narrow",system-ui,sans-serif;
+  --body:"Source Serif 4",Georgia,serif;
+  --mono:"JetBrains Mono",ui-monospace,monospace;
+}
+:root[data-pal="indigo"]{--paper:#F0EEF6;--rule:#D3CDE3;--c:#33197A;--deep:#2A1366;--soft:#E9E3F7;--light:#F59A2B;--on-deep-muted:#D3C7F2}
+:root[data-pal="sapin"]{--paper:#EEF2EF;--rule:#CAD6CF;--c:#0E4A3A;--deep:#0B3D30;--soft:#DDEDE6;--light:#E3A72F;--on-deep-muted:#BFDDD0}
+:root[data-pal="petrole"]{--paper:#EDF2F3;--rule:#C8D6D9;--c:#0A4A57;--deep:#083E49;--soft:#DCEDF0;--light:#EE6A3A;--on-deep-muted:#BCDCE2}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--paper);color:var(--ink);font-family:var(--body);font-size:17px;line-height:1.6;padding:0 16px 64px;transition:background-color .3s}
+.topbar{height:8px;background:var(--deep);margin:0 -16px 20px}
+.wrap{max-width:980px;margin:0 auto;display:flex;flex-direction:column;gap:64px}
+h1,h2,h3{font-family:var(--display);font-weight:800;line-height:1.02;margin:0;text-wrap:balance;letter-spacing:.01em}
+h2{font-size:clamp(30px,5vw,42px);text-transform:uppercase}
+h3{font-size:22px;font-weight:600;text-transform:uppercase;letter-spacing:.03em}
+p{margin:0;text-wrap:pretty}
+a{color:var(--c)}
+.eyebrow{font-family:var(--mono);font-size:12px;letter-spacing:.14em;text-transform:uppercase;color:var(--c);font-weight:600}
+.sec{display:flex;flex-direction:column;gap:18px}
+.lead{max-width:62ch;color:var(--muted)}
+nav{display:flex;align-items:center;justify-content:space-between;flex-wrap:wrap;gap:12px}
+nav .links{display:flex;gap:18px;flex-wrap:wrap;font-family:var(--mono);font-size:12.5px}
+nav .links a{text-decoration:none;color:var(--muted)}
+nav .links a:hover{color:var(--c)}
+.palbar{display:flex;align-items:center;gap:6px;font-family:var(--mono);font-size:12px;color:var(--muted)}
+.palbar button{display:inline-flex;align-items:center;justify-content:center;width:28px;height:28px;border-radius:50%;border:2px solid var(--rule);background:var(--card);cursor:pointer;padding:0}
+.palbar button[aria-pressed="true"]{border-color:var(--ink)}
+.palbar i{width:16px;height:16px;border-radius:50%;display:block}
+.hero{display:grid;grid-template-columns:minmax(0,1.5fr) minmax(0,1fr);gap:40px;align-items:end}
+.thesis{font-weight:800;font-size:clamp(46px,8vw,92px);line-height:.92;text-transform:uppercase;margin-top:12px;position:relative;z-index:0}
+.thesis em{font-style:normal;color:var(--c);position:relative}
+.thesis em::after{content:"";position:absolute;left:0;right:0;bottom:.06em;height:.14em;background:var(--light);z-index:-1;opacity:.85}
+.hero p.sub{margin-top:18px;max-width:52ch;font-size:19px}
+.cta-row{display:flex;gap:10px;flex-wrap:wrap;margin-top:24px}
+.btn{font:600 14px var(--mono);border:1.5px solid var(--c);background:var(--card);color:var(--c);padding:9px 16px;border-radius:2px;cursor:pointer;min-height:44px;text-decoration:none;display:inline-flex;align-items:center}
+.btn.primary{background:var(--c);color:#fff}
+.btn:hover{opacity:.88}
+.card{background:var(--card);border:1px solid var(--rule);border-radius:4px;padding:18px 18px 14px}
+.punch-head{display:flex;justify-content:space-between;font-family:var(--mono);font-size:11px;letter-spacing:.12em;text-transform:uppercase;color:var(--c);font-weight:600;border-bottom:2px solid var(--c);padding-bottom:6px}
+.punch{list-style:none;margin:0;padding:0}
+.punch li{display:grid;grid-template-columns:28px minmax(0,1fr);gap:10px;align-items:start;padding:10px 0;border-bottom:1px dashed var(--rule);font-size:15px;line-height:1.4}
+.punch li:last-child{border-bottom:0}
+.dot{width:18px;height:18px;border-radius:50%;background:var(--c);margin-top:2px;position:relative}
+.dot::after{content:"";position:absolute;inset:5px;border-radius:50%;background:var(--light)}
+.band{background:var(--deep);color:var(--on-deep);border-radius:6px;padding:32px clamp(18px,4vw,44px);display:flex;flex-direction:column;gap:22px;position:relative;overflow:hidden;transition:background-color .3s}
+.band::after{content:"";position:absolute;right:-60px;top:-60px;width:260px;height:260px;border-radius:50%;background:radial-gradient(circle,var(--light) 0,transparent 65%);opacity:.18;pointer-events:none}
+.band .eyebrow{color:var(--on-deep-muted)}
+.band h2{color:var(--on-deep)}
+.proof{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:28px;position:relative;z-index:1}
+.proof strong{font-family:var(--display);font-weight:800;font-size:clamp(30px,4vw,42px);line-height:1;text-transform:uppercase;display:block;color:var(--light);margin-bottom:8px}
+.proof p{color:var(--on-deep-muted);font-size:15px;line-height:1.45}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:18px}
+.grid .card{border-top:4px solid var(--c);display:flex;flex-direction:column;gap:8px;padding:20px}
+.grid .card p{color:var(--muted);font-size:16px}
+.qtag{font-family:var(--mono);font-size:11px;font-weight:600;letter-spacing:.1em;text-transform:uppercase;color:var(--on-deep);background:var(--deep);align-self:flex-start;padding:3px 9px;border-radius:2px}
+.themes{display:flex;flex-wrap:wrap;gap:8px}
+.tag{font-family:var(--mono);font-size:13px;border:1.5px solid var(--c);color:var(--c);background:var(--soft);padding:5px 10px;border-radius:2px}
+.about{display:grid;grid-template-columns:minmax(0,1.2fr) minmax(0,1fr);gap:32px;align-items:start}
+.about .txt{display:flex;flex-direction:column;gap:14px}
+.facts{list-style:none;margin:0;padding:0;border-top:3px solid var(--c)}
+.facts li{padding:12px 0;border-bottom:1px solid var(--rule);font-size:15px}
+.facts b{font-family:var(--mono);font-size:11px;letter-spacing:.12em;text-transform:uppercase;color:var(--c);display:block}
+.join{display:grid;grid-template-columns:minmax(0,1.2fr) minmax(0,1fr);gap:32px;align-items:start}
+.sub-card{display:flex;flex-direction:column;gap:12px;border-top:4px solid var(--c)}
+.row{display:flex;flex-wrap:wrap;gap:8px;align-items:center}
+.addr{font-family:var(--mono);font-size:15px;user-select:all;word-break:break-all}
+.msg{font-family:var(--mono);font-size:12.5px;color:var(--muted);min-height:1em}
+button:focus-visible,a:focus-visible{outline:3px solid var(--c);outline-offset:2px}
+footer{font-family:var(--mono);font-size:12px;color:var(--muted);border-top:2px solid var(--c);padding-top:14px}
+@media (max-width:760px){.hero,.join,.about{grid-template-columns:minmax(0,1fr)}}
+@media (prefers-reduced-motion:no-preference){.thesis{animation:in .7s ease-out both}@keyframes in{from{transform:translateY(8px);opacity:.4}to{transform:none;opacity:1}}}
+</style>
+</head>
+<body>
+<div class="topbar" aria-hidden="true"></div>
+<div class="wrap">
+
+  <nav>
+    <div class="links">
+      <a href="#ecriture">Écriture</a>
+      <a href="#reseaux">Réseaux sociaux</a>
+      <a href="#journalisme">Journalisme</a>
+      <a href="#apropos">À propos</a>
+      <a href="#contact">Contact</a>
+    </div>
+    <div class="palbar" role="group" aria-label="Choisir la teinte de la page">
+      <button type="button" data-pal="grenat" aria-pressed="true" aria-label="Grenat"><i style="background:#6E1630"></i></button>
+      <button type="button" data-pal="indigo" aria-pressed="false" aria-label="Indigo"><i style="background:#33197A"></i></button>
+      <button type="button" data-pal="sapin" aria-pressed="false" aria-label="Sapin"><i style="background:#0E4A3A"></i></button>
+      <button type="button" data-pal="petrole" aria-pressed="false" aria-label="Pétrole"><i style="background:#0A4A57"></i></button>
+    </div>
+  </nav>
+
+  <header class="hero">
+    <div>
+      <p class="eyebrow">Amandine Liard · Journaliste &amp; créatrice de contenus</p>
+      <h1 class="thesis">Écrire ce qu'on ne voit <em>pas</em></h1>
+      <p class="sub">Reportages, brand content, scripts, discours et réseaux sociaux : j'écris et je structure vos contenus, <b style="color:var(--c)">de l'idée à la publication</b>.</p>
+      <div class="cta-row">
+        <a class="btn primary" href="#contact">Parler de votre projet</a>
+        <a class="btn" href="#ecriture">Voir les prestations</a>
+      </div>
+    </div>
+    <div class="card" aria-label="Ce que je fais">
+      <div class="punch-head"><span>Ce que je fais</span><span>Freelance</span></div>
+      <ol class="punch">
+        <li><span class="dot" aria-hidden="true"></span><span><b>Écrire</b> articles, scripts, discours, contenus de marque</span></li>
+        <li><span class="dot" aria-hidden="true"></span><span><b>Structurer</b> une stratégie éditoriale et un calendrier</span></li>
+        <li><span class="dot" aria-hidden="true"></span><span><b>Animer</b> réseaux sociaux et ateliers d'écriture</span></li>
+        <li><span class="dot" aria-hidden="true"></span><span><b>Accompagner</b> votre prise de parole</span></li>
+      </ol>
+    </div>
+  </header>
+
+  <section class="band" aria-label="Repères">
+    <p class="eyebrow">Repères</p>
+    <div class="proof">
+      <div><strong>Meilleure plume voyage</strong><p>Prix Outstanding Travel Writer, Global Media Marketplace 2026</p></div>
+      <div><strong>302 000 vues</strong><p>Un format vidéo psycho × cinéma que j'ai créé, repris par l'acteur du film</p></div>
+      <div><strong>Ex-rédactrice en chef</strong><p>Web et réseaux sociaux de Psychologies et OhMyMag : refonte éditoriale, newsletters</p></div>
+    </div>
+  </section>
+
+  <section class="sec" id="ecriture" aria-labelledby="h-e">
+    <p class="eyebrow">Prestations</p>
+    <h2 id="h-e">Écriture</h2>
+    <p class="lead">Un texte qui sert un objectif précis : informer, convaincre, faire entendre une voix.</p>
+    <div class="grid">
+      <div class="card"><span class="qtag">Presse &amp; marques</span><h3>Articles et brand content</h3><p>Articles, reportages et contenus de marque pour des médias, des régies et des entreprises. Tous formats, tous supports.</p></div>
+      <div class="card"><span class="qtag">Ghostwriting</span><h3>Scripts de podcasts et de vidéos</h3><p>J'écris dans votre voix : scripts, trames d'épisodes, narration. Vous gardez la signature.</p></div>
+      <div class="card"><span class="qtag">Sur mesure</span><h3>Discours</h3><p>Discours de mariage pour les invités et pour les mariés. On cadre ensemble les souvenirs et le ton.</p></div>
+      <div class="card"><span class="qtag">Transmission</span><h3>Ateliers d'écriture</h3><p>Pour associations, équipes et groupes : écriture créative, récit de soi, poésie.</p></div>
+      <div class="card"><span class="qtag">Émissions</span><h3>Sourcing d'invités</h3><p>Je trouve, contacte et convaincs les bons invités pour vos podcasts, vidéos et interviews.</p></div>
+      <div class="card"><span class="qtag">Accompagnement</span><h3>Personal branding et média training</h3><p>Sessions ponctuelles pour clarifier votre message, soigner votre présence en ligne, préparer vos prises de parole.</p></div>
+    </div>
+  </section>
+
+  <section class="sec" id="reseaux" aria-labelledby="h-r">
+    <p class="eyebrow">Prestations</p>
+    <h2 id="h-r">Réseaux sociaux</h2>
+    <p class="lead">Une ligne éditoriale claire, des contenus après lesquels le lecteur repart avec quelque chose à retenir.</p>
+    <div class="grid">
+      <div class="card"><span class="qtag">Cap</span><h3>Stratégie éditoriale</h3><p>Positionnement, piliers de contenu, calendrier de publication. Instagram, LinkedIn, Threads.</p></div>
+      <div class="card"><span class="qtag">Production</span><h3>Création de contenus</h3><p>Carrousels, posts, scripts de vidéos courtes, newsletters, du brief à la publication.</p></div>
+      <div class="card"><span class="qtag">Fidélisation</span><h3>Formats éditoriaux</h3><p>Séries et rendez-vous récurrents qui installent une audience, de la conception au lancement.</p></div>
+    </div>
+  </section>
+
+  <section class="sec" id="journalisme" aria-labelledby="h-j">
+    <p class="eyebrow">Signature</p>
+    <h2 id="h-j">Journalisme</h2>
+    <p class="lead">Je raconte des réalités peu visibles, avec du terrain, des sources et un angle. Presse magazine, web, audio et vidéo.</p>
+    <div class="themes">
+      <span class="tag">Tourisme</span>
+      <span class="tag">Santé mentale</span>
+      <span class="tag">Culture</span>
+      <span class="tag">Handicap</span>
+      <span class="tag">Neurodivergence</span>
+    </div>
+  </section>
+
+  <section class="sec" id="apropos" aria-labelledby="h-a">
+    <p class="eyebrow">Qui écrit</p>
+    <h2 id="h-a">À propos</h2>
+    <div class="about">
+      <div class="txt">
+        <p>Je suis journaliste et créatrice de contenus, basée en Île-de-France. Ancienne rédactrice en chef web, j'ai piloté des rédactions, des refontes de sites et des formats vidéo à fort impact.</p>
+        <p>J'écris aussi de la poésie, je monte sur scène en improvisation et je prépare un recueil. Cette double culture, journalisme et création, donne des textes précis et vivants.</p>
+      </div>
+      <ul class="facts">
+        <li><b>Formation</b>Master Journalisme culturel &amp; Infocom, Sorbonne-Nouvelle</li>
+        <li><b>Réseaux sociaux</b>Certifiée Social Média Experte (Social Media Lab)</li>
+        <li><b>Langues</b>Français, anglais (rendez-vous professionnels menés à l'international)</li>
+      </ul>
+    </div>
+  </section>
+
+  <section class="sec" id="contact" aria-labelledby="h-c">
+    <p class="eyebrow">Une idée, un projet</p>
+    <h2 id="h-c">Travaillons ensemble</h2>
+    <div class="join">
+      <p class="lead">Décrivez-moi votre projet en quelques lignes : je reviens vers vous avec une première piste.</p>
+      <div class="card sub-card">
+        <h3>M'écrire</h3>
+        <p class="addr" id="mail">amandine.liard@gmail.com</p>
+        <div class="row">
+          <a class="btn primary" href="mailto:amandine.liard@gmail.com?subject=Projet%20de%20contenu">Envoyer un mail</a>
+          <button class="btn" type="button" id="copy">Copier l'adresse</button>
+          <a class="btn" href="https://www.linkedin.com/in/amandine-liard/" target="_blank" rel="noopener">LinkedIn ↗</a>
+        </div>
+        <p class="msg" id="copyMsg" aria-live="polite"></p>
+      </div>
+    </div>
+  </section>
+
+  <footer>Amandine Liard · Journaliste indépendante · Ermont et Paris</footer>
+</div>
+
+<script>
+const $=s=>document.querySelector(s);
+document.querySelectorAll(".palbar button").forEach(b=>b.addEventListener("click",()=>{
+  const p=b.dataset.pal;
+  if(p==="grenat")document.documentElement.removeAttribute("data-pal");else document.documentElement.setAttribute("data-pal",p);
+  document.querySelectorAll(".palbar button").forEach(x=>x.setAttribute("aria-pressed",x===b));
+}));
+$("#copy").addEventListener("click",()=>{
+  navigator.clipboard.writeText($("#mail").textContent)
+    .then(()=>{$("#copyMsg").textContent="Adresse copiée."})
+    .catch(()=>{$("#copyMsg").textContent="Sélectionne l'adresse pour la copier."});
+});
+</script>
+</body>
+</html>
